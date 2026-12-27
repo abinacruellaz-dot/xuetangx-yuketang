@@ -1,0 +1,13 @@
+{
+  "source": [
+    {"id": 1, "stem": "一周有____天。", "blanks": 1, "published": [["七", "7"]]},
+    {"id": 2, "stem": "哪些是偶数？", "options": {"A": "2", "B": "3", "C": "4"}, "published": ["A", "C"]},
+    {"id": 3, "stem": "____加____等于三。", "blanks": 2, "published": ["一", "二"]}
+  ],
+  "target": [
+    {"id": 5, "stem": "哪些是偶数？", "options": {"A": "4", "B": "2", "C": "3"}, "status": "blank"},
+    {"id": 6, "stem": "一周有____天。", "blanks": 1, "status": "submitted", "published": ["7"]},
+    {"id": 7, "stem": "____加____等于三。", "blanks": 2, "status": "blank"},
+    {"id": 8, "stem": "一年有____个月。", "blanks": 1, "status": "blank"}
+  ]
+}

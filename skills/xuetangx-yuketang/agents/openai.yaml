@@ -1,0 +1,3 @@
+interface:
+  display_name: "学堂在线与雨课堂习题核对"
+  short_description: "核对同一章节的题干、填空和选项，按需预填雨课堂未答练习"
